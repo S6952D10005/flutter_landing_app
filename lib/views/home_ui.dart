@@ -1,3 +1,4 @@
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -51,7 +52,10 @@ class _HomeUIState extends State<HomeUI> {
             children: [
               Expanded(
                 child: Center(
-                  child: Image.asset('assets/images/home_banner.png', height: 220),
+                  child: SvgPicture.asset(
+                    'assets/images/home_banner.svg',
+                    height: 220,
+                  ),
                 ),
               ),
               _menuButton('Go to A Page', _pink, const A01PageUI()),

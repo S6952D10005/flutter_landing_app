@@ -1,3 +1,4 @@
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -65,7 +66,7 @@ class _B01PageUIState extends State<B01PageUI> {
                   Expanded(
                     child: Padding(
                       padding: const EdgeInsets.only(top: 24),
-                      child: Image.asset('assets/images/b01_banner.png'),
+                      child: SvgPicture.asset('assets/images/b01_banner.svg'),
                     ),
                   ),
                   const SizedBox(height: 24),

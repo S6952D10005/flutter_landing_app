@@ -1,3 +1,4 @@
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -46,7 +47,7 @@ class _A01PageUIState extends State<A01PageUI> {
                     bottom: Radius.circular(40),
                   ),
                 ),
-                child: Image.asset('assets/images/a01_banner.png'),
+                child: SvgPicture.asset('assets/images/a01_banner.svg'),
               ),
             ),
             Padding(
