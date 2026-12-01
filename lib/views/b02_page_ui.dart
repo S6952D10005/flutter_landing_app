@@ -29,7 +29,7 @@ class _B02PageUIState extends State<B02PageUI> {
   InputDecoration _fieldDecoration(String hint, {Widget? suffix}) {
     return InputDecoration(
       hintText: hint,
-      hintStyle: GoogleFonts.poppins(fontSize: 14, color: const Color(0xFF626262)),
+      hintStyle: GoogleFonts.kanit(fontSize: 14, color: const Color(0xFF626262)),
       filled: true,
       fillColor: _fieldColor,
       contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 18),
@@ -110,7 +110,7 @@ class _B02PageUIState extends State<B02PageUI> {
                   Text(
                     'Login here',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 30,
                       fontWeight: FontWeight.bold,
                       color: _blue,
@@ -120,7 +120,7 @@ class _B02PageUIState extends State<B02PageUI> {
                   Text(
                     "Welcome back you've\nbeen missed!",
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 20,
                       fontWeight: FontWeight.w600,
                       color: Colors.black,
@@ -157,7 +157,7 @@ class _B02PageUIState extends State<B02PageUI> {
                       style: TextButton.styleFrom(foregroundColor: _blue),
                       child: Text(
                         'Forgot your password?',
-                        style: GoogleFonts.poppins(
+                        style: GoogleFonts.kanit(
                           fontSize: 14,
                           fontWeight: FontWeight.w600,
                         ),
@@ -189,7 +189,7 @@ class _B02PageUIState extends State<B02PageUI> {
                       ),
                       child: Text(
                         'Sign in',
-                        style: GoogleFonts.poppins(
+                        style: GoogleFonts.kanit(
                           fontSize: 20,
                           fontWeight: FontWeight.w600,
                         ),
@@ -207,7 +207,7 @@ class _B02PageUIState extends State<B02PageUI> {
                     ),
                     child: Text(
                       'Create new account',
-                      style: GoogleFonts.poppins(
+                      style: GoogleFonts.kanit(
                         fontSize: 14,
                         fontWeight: FontWeight.w600,
                       ),
@@ -217,7 +217,7 @@ class _B02PageUIState extends State<B02PageUI> {
                   Text(
                     'Or continue with',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
                       color: _blue,

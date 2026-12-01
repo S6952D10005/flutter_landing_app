@@ -32,7 +32,7 @@ class _B03PageUIState extends State<B03PageUI> {
   InputDecoration _fieldDecoration(String hint, {Widget? suffix}) {
     return InputDecoration(
       hintText: hint,
-      hintStyle: GoogleFonts.poppins(fontSize: 14, color: const Color(0xFF626262)),
+      hintStyle: GoogleFonts.kanit(fontSize: 14, color: const Color(0xFF626262)),
       filled: true,
       fillColor: _fieldColor,
       contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 18),
@@ -124,7 +124,7 @@ class _B03PageUIState extends State<B03PageUI> {
                   Text(
                     'Create Account',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 30,
                       fontWeight: FontWeight.bold,
                       color: _blue,
@@ -134,7 +134,7 @@ class _B03PageUIState extends State<B03PageUI> {
                   Text(
                     'Create an account so you can explore all the\nexisting jobs',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 14,
                       fontWeight: FontWeight.w500,
                       color: Colors.black,
@@ -195,7 +195,7 @@ class _B03PageUIState extends State<B03PageUI> {
                       ),
                       child: Text(
                         'Sign up',
-                        style: GoogleFonts.poppins(
+                        style: GoogleFonts.kanit(
                           fontSize: 20,
                           fontWeight: FontWeight.w600,
                         ),
@@ -213,7 +213,7 @@ class _B03PageUIState extends State<B03PageUI> {
                     ),
                     child: Text(
                       'Already have an account',
-                      style: GoogleFonts.poppins(
+                      style: GoogleFonts.kanit(
                         fontSize: 14,
                         fontWeight: FontWeight.w600,
                       ),
@@ -223,7 +223,7 @@ class _B03PageUIState extends State<B03PageUI> {
                   Text(
                     'Or continue with',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
                       color: _blue,

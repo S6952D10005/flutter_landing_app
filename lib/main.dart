@@ -1,3 +1,4 @@
+import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'views/home_ui.dart';
@@ -11,10 +12,11 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       title: 'Flutter Landing App',
       debugShowCheckedModeBanner: false,
-      home: HomeUI(),
+      theme: ThemeData(textTheme: GoogleFonts.kanitTextTheme()),
+      home: const HomeUI(),
     );
   }
 }

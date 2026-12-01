@@ -73,7 +73,7 @@ class _B01PageUIState extends State<B01PageUI> {
                   Text(
                     'Discover Your\nDream Job here',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 32,
                       fontWeight: FontWeight.w600,
                       color: _blue,
@@ -85,7 +85,7 @@ class _B01PageUIState extends State<B01PageUI> {
                     'Explore all the existing job roles based on your\n'
                     'interest and study major',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.kanit(
                       fontSize: 13,
                       color: Colors.black87,
                     ),
@@ -119,7 +119,7 @@ class _B01PageUIState extends State<B01PageUI> {
                             ),
                             child: Text(
                               'Login',
-                              style: GoogleFonts.poppins(
+                              style: GoogleFonts.kanit(
                                 fontSize: 18,
                                 fontWeight: FontWeight.w600,
                               ),
@@ -137,7 +137,7 @@ class _B01PageUIState extends State<B01PageUI> {
                           ),
                           child: Text(
                             'Register',
-                            style: GoogleFonts.poppins(
+                            style: GoogleFonts.kanit(
                               fontSize: 18,
                               fontWeight: FontWeight.w600,
                             ),

@@ -27,7 +27,7 @@ class _A02PageUIState extends State<A02PageUI> {
   InputDecoration _fieldDecoration(String hint, {Widget? suffix}) {
     return InputDecoration(
       hintText: hint,
-      hintStyle: GoogleFonts.outfit(fontSize: 13, color: Colors.black54),
+      hintStyle: GoogleFonts.kanit(fontSize: 13, color: Colors.black54),
       filled: true,
       fillColor: _fieldColor,
       contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 18),
@@ -86,7 +86,7 @@ class _A02PageUIState extends State<A02PageUI> {
               Text(
                 'Welcome to SAU',
                 textAlign: TextAlign.center,
-                style: GoogleFonts.outfit(
+                style: GoogleFonts.kanit(
                   fontSize: 28,
                   fontWeight: FontWeight.w600,
                   color: _textDark,
@@ -96,7 +96,7 @@ class _A02PageUIState extends State<A02PageUI> {
               Text(
                 'ยินดีต้อนรับสู่มหาวิทยาลัยเอเชียอาคเนย์',
                 textAlign: TextAlign.center,
-                style: GoogleFonts.outfit(fontSize: 12, color: Colors.black54),
+                style: GoogleFonts.kanit(fontSize: 12, color: Colors.black54),
               ),
               const SizedBox(height: 48),
               TextField(
@@ -128,7 +128,7 @@ class _A02PageUIState extends State<A02PageUI> {
                   style: TextButton.styleFrom(foregroundColor: _textDark),
                   child: Text(
                     'Forgot Password ?',
-                    style: GoogleFonts.outfit(
+                    style: GoogleFonts.kanit(
                       fontSize: 12,
                       fontWeight: FontWeight.w500,
                     ),
@@ -150,7 +150,7 @@ class _A02PageUIState extends State<A02PageUI> {
                   ),
                   child: Text(
                     'Sign in',
-                    style: GoogleFonts.outfit(
+                    style: GoogleFonts.kanit(
                       fontSize: 17,
                       fontWeight: FontWeight.w600,
                     ),
@@ -165,7 +165,7 @@ class _A02PageUIState extends State<A02PageUI> {
                     padding: const EdgeInsets.symmetric(horizontal: 10),
                     child: Text(
                       'Or Sign up With',
-                      style: GoogleFonts.outfit(
+                      style: GoogleFonts.kanit(
                         fontSize: 11,
                         color: Colors.black54,
                       ),

@@ -35,7 +35,7 @@ class _HomeUIState extends State<HomeUI> {
         ),
         child: Text(
           text,
-          style: GoogleFonts.poppins(fontSize: 14, fontWeight: FontWeight.w600),
+          style: GoogleFonts.kanit(fontSize: 14, fontWeight: FontWeight.w600),
         ),
       ),
     );

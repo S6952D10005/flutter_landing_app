@@ -58,7 +58,7 @@ class _A01PageUIState extends State<A01PageUI> {
                   Text(
                     'Dev Family\nFlutter&Dart by SAU',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.outfit(
+                    style: GoogleFonts.kanit(
                       fontSize: 26,
                       fontWeight: FontWeight.w600,
                       color: _textDark,
@@ -72,7 +72,7 @@ class _A01PageUIState extends State<A01PageUI> {
                     'et. Eget viverra urna, vestibulum egestas faucibus egestas. '
                     'Sagittis nam velit volutpat eu nunc.',
                     textAlign: TextAlign.center,
-                    style: GoogleFonts.outfit(
+                    style: GoogleFonts.kanit(
                       fontSize: 12,
                       color: _textDark,
                       height: 1.4,
@@ -102,7 +102,7 @@ class _A01PageUIState extends State<A01PageUI> {
                             ),
                             child: Text(
                               'Sign in',
-                              style: GoogleFonts.outfit(
+                              style: GoogleFonts.kanit(
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
                               ),
@@ -118,7 +118,7 @@ class _A01PageUIState extends State<A01PageUI> {
                             ),
                             child: Text(
                               'Register',
-                              style: GoogleFonts.outfit(
+                              style: GoogleFonts.kanit(
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
                               ),
