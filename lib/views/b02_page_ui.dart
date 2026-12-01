@@ -1,0 +1,246 @@
+import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'b03_page_ui.dart';
+
+class B02PageUI extends StatefulWidget {
+  const B02PageUI({super.key});
+
+  @override
+  State<B02PageUI> createState() => _B02PageUIState();
+}
+
+class _B02PageUIState extends State<B02PageUI> {
+  static const Color _blue = Color(0xFF1F41BB);
+  static const Color _fieldColor = Color(0xFFF1F4FF);
+  static const Color _circleColor = Color(0xFFF8F9FF);
+
+  final TextEditingController _emailCtrl = TextEditingController();
+  final TextEditingController _passwordCtrl = TextEditingController();
+  bool _hidePassword = true;
+
+  @override
+  void dispose() {
+    _emailCtrl.dispose();
+    _passwordCtrl.dispose();
+    super.dispose();
+  }
+
+  InputDecoration _fieldDecoration(String hint, {Widget? suffix}) {
+    return InputDecoration(
+      hintText: hint,
+      hintStyle: GoogleFonts.poppins(fontSize: 14, color: const Color(0xFF626262)),
+      filled: true,
+      fillColor: _fieldColor,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 18),
+      suffixIcon: suffix,
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(10),
+        borderSide: BorderSide.none,
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(10),
+        borderSide: const BorderSide(color: _blue, width: 2),
+      ),
+    );
+  }
+
+  Widget _socialButton(String iconPath) {
+    return InkWell(
+      onTap: () {},
+      borderRadius: BorderRadius.circular(10),
+      child: Container(
+        width: 60,
+        height: 44,
+        padding: const EdgeInsets.all(11),
+        decoration: BoxDecoration(
+          color: const Color(0xFFECECEC),
+          borderRadius: BorderRadius.circular(10),
+        ),
+        child: Image.asset(iconPath),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.white,
+      extendBodyBehindAppBar: true,
+      appBar: AppBar(
+        backgroundColor: Colors.transparent,
+        foregroundColor: Colors.black,
+        elevation: 0,
+        scrolledUnderElevation: 0,
+      ),
+      body: Stack(
+        children: [
+          // Decorative background circles
+          Positioned(
+            top: -180,
+            right: -160,
+            child: Container(
+              width: 400,
+              height: 400,
+              decoration: const BoxDecoration(
+                color: _circleColor,
+                shape: BoxShape.circle,
+              ),
+            ),
+          ),
+          Positioned(
+            top: -60,
+            right: -240,
+            child: Container(
+              width: 380,
+              height: 380,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                border: Border.all(color: _circleColor, width: 3),
+              ),
+            ),
+          ),
+          SafeArea(
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.symmetric(horizontal: 28),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const SizedBox(height: 60),
+                  Text(
+                    'Login here',
+                    textAlign: TextAlign.center,
+                    style: GoogleFonts.poppins(
+                      fontSize: 30,
+                      fontWeight: FontWeight.bold,
+                      color: _blue,
+                    ),
+                  ),
+                  const SizedBox(height: 20),
+                  Text(
+                    "Welcome back you've\nbeen missed!",
+                    textAlign: TextAlign.center,
+                    style: GoogleFonts.poppins(
+                      fontSize: 20,
+                      fontWeight: FontWeight.w600,
+                      color: Colors.black,
+                    ),
+                  ),
+                  const SizedBox(height: 56),
+                  TextField(
+                    controller: _emailCtrl,
+                    keyboardType: TextInputType.emailAddress,
+                    decoration: _fieldDecoration('Email'),
+                  ),
+                  const SizedBox(height: 22),
+                  TextField(
+                    controller: _passwordCtrl,
+                    obscureText: _hidePassword,
+                    decoration: _fieldDecoration(
+                      'Password',
+                      suffix: IconButton(
+                        icon: Icon(
+                          _hidePassword ? Icons.visibility_off : Icons.visibility,
+                          color: Colors.black38,
+                          size: 20,
+                        ),
+                        onPressed: () =>
+                            setState(() => _hidePassword = !_hidePassword),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: TextButton(
+                      onPressed: () {},
+                      style: TextButton.styleFrom(foregroundColor: _blue),
+                      child: Text(
+                        'Forgot your password?',
+                        style: GoogleFonts.poppins(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 20),
+                  Container(
+                    height: 60,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(10),
+                      boxShadow: const [
+                        BoxShadow(
+                          color: Color(0xFFCBD6FF),
+                          blurRadius: 20,
+                          offset: Offset(0, 10),
+                        ),
+                      ],
+                    ),
+                    child: ElevatedButton(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: _blue,
+                        foregroundColor: Colors.white,
+                        elevation: 0,
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(10),
+                        ),
+                      ),
+                      child: Text(
+                        'Sign in',
+                        style: GoogleFonts.poppins(
+                          fontSize: 20,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 24),
+                  TextButton(
+                    onPressed: () => Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => const B03PageUI()),
+                    ),
+                    style: TextButton.styleFrom(
+                      foregroundColor: const Color(0xFF494949),
+                    ),
+                    child: Text(
+                      'Create new account',
+                      style: GoogleFonts.poppins(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 48),
+                  Text(
+                    'Or continue with',
+                    textAlign: TextAlign.center,
+                    style: GoogleFonts.poppins(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      color: _blue,
+                    ),
+                  ),
+                  const SizedBox(height: 20),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      _socialButton('assets/icon/google.png'),
+                      const SizedBox(width: 10),
+                      _socialButton('assets/icon/facebook.png'),
+                      const SizedBox(width: 10),
+                      _socialButton('assets/icon/apple.png'),
+                    ],
+                  ),
+                  const SizedBox(height: 32),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
